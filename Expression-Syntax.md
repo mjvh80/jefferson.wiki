@@ -1,5 +1,7 @@
 Expressions follow mostly C# expressions. Some differences are documented here.
 
+Expression can be commented out using `// ..` syntax, `/* ... */` is **not** supported right now. This means you can also comment out a directive by using `$$//#define .... /$$`.
+
 **Regex Literals**
 
 Jefferson supports regex literals of the form `/regex/flags`. The regular expression syntax used is standard .NET. Flags supported include:
