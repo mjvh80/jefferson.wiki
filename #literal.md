@@ -11,7 +11,8 @@ $$#literal$$
 $$/literal$$
 ```
 
-* May be empty: false
+* May be **empty**: **no**
+* May be **nested**: **no**
 
 The body of the literal directive can contain $ characters which are literally output (verbatim).
 
