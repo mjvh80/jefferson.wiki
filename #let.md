@@ -10,6 +10,9 @@ $$#let varA = exprA; varB = exprB; ... $$
 $$/let$$
 ```
 
+* May be **empty**: **no**
+* May be **nested**: **yes**
+
 The expressions are evaluated within the current scope. Note that the let directive does **not** introduce a new scope itself. This means it is not possible to access a variable in the current scope that has been bound to a new value using a let expression. There is, however, a way to work around this by using a `$$#block$$` expression.
 
 ```
@@ -34,9 +37,6 @@ $$#out$$
    $$/if$$
 $$/let$$
 ```
-
-* May be **empty**: **no**
-* May be **nested**: **yes**
 
 Thus the let keyword is followed by a variable name and then the part of the body until `$$#out$$` is considered the definition of type `String`. The actual output of this directive is the body part from `$$#out$$` until `$$/let$$`.
 
