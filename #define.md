@@ -20,6 +20,9 @@ $$/define$$
 $$#define int fnA(string arg0, Foo.Bar.SomeType arg1) = ... /$$
 ```
 
+* May be **empty**: **yes**
+* May be **nested**: **yes**
+
 ## Examples ##
 
 ```
