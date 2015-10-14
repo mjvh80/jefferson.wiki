@@ -3,9 +3,9 @@
 * [[Why Jefferson]]
 
 **Directives**
-* \#if
-* \#define
-* \#let
-* \#block
-* \#pragma
-* \#each
+* [[\#if]]
+* [[\#define]]
+* [[\#let]]
+* [[\#block]]
+* [[\#pragma]]
+* [[\#each]]
