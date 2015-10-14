@@ -1,4 +1,4 @@
 **Intro**
-[[Why Jefferson]]
+* [[Why Jefferson]]
 
 **Documentation**
