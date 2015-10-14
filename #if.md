@@ -16,6 +16,9 @@ $$#else$$
 $$/if$$
 ```
 
+* May be **empty**: **no**
+* May be **nested**: **yes**
+
 Here `$$#else` is optional, and `$$#elif$$` can occur 0 or more times. `<expr>` denotes a usual expression evaluated against the current context/scope to a Boolean value.
 
 The if directive does not introduce a new scope.
