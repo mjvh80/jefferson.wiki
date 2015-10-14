@@ -10,7 +10,7 @@ $$#comment$$
 $$/comment$$
 ```
 
-* May be **empty**: **true**
-* May be **nested**: **false**
+* May be **empty**: **yes**
+* May be **nested**: **no**
 
 This can be useful for adding comments to files that do not support native comments or if comments should not exist in a final processed file.
