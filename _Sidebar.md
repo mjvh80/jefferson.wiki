@@ -2,7 +2,6 @@
 
 **Intro**
 * [[Home]]
-* [[Why Jefferson]]
 * [[Directive Syntax]]
 * [[Expression Syntax]]
 
