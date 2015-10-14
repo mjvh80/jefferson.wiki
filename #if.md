@@ -1,5 +1,6 @@
-### `$$#if$$` ###
 The if directive can be used for conditional output. If the given expression evaluates to true its contents are output. Otherwise if there is an elif statement or an else statement these are executed and otherwise nothing is output.
+
+***
 
 ## Syntax ##
 
