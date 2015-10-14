@@ -9,3 +9,5 @@
 * [[#block]]
 * [[#pragma]]
 * [[#each]]
+* [[#literal]]
+* [[#comment]]
