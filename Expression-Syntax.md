@@ -1,6 +1,7 @@
 Expressions follow mostly C# expressions. Some differences are documented here.
 
 **Regex Literals**
+
 Jefferson supports regex literals of the form `/regex/flags`. The regular expression syntax used is standard .NET. Flags supported include:
 
 * i: match case insensitive (note: this may be the default depending on settings)
@@ -8,9 +9,12 @@ Jefferson supports regex literals of the form `/regex/flags`. The regular expres
 * todo
 
 **=~ operator**
+
 For example `foobar =~ /BAR/i` evaluates to true.
 
+
 **and or**
+
 `&&` and `||` have aliases `and` and `or`, in particular because they're nicer to use from within an XML document.
 
 ## Type Coercion ##
