@@ -13,6 +13,8 @@ $$#pragma string /$$
 
 Here `string` can be any string that can be interpreted by the parser or caller. This can be done by hooking the `PragmaSeen` event of the `TemplateParser` and then parse the given string.
 
+For more info see [[Pragmas]].
+
 ## Example ##
 
 The file processor (provided in the `Jefferson.FileProcessing`) supports the `dontprocess` pragma which directs the processor not to perform any processing on a given file, e.g.
