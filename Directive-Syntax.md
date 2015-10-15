@@ -11,7 +11,6 @@ name ::= [a-zA-Z]+
 args ::= any string not containing special markers
 body ::= any string which may contain nested markers
 whitespace ::= whitespace as defined by Char.IsWhiteSpace
-
 ```
 
 As seen here an *empty* directive, is a directive without *body*, akin to empty xml tags.
