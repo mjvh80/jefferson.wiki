@@ -56,6 +56,20 @@ Type coercion is more flexible than C#. In particular the following implicit con
 
 It is fairly easy to support most of the above (save perhaps overload resolving but XSLT extensions don't do this either). Feel free to open a PR with any of these implemented otherwise they may appear on a as-needed basis. I would prefer to keep things simple so I'm not sure if casting or overload resolution should ever be supported.
 
+## Case Sensitivity and Cultures
+
+By default Jefferson is case insensitive in how variables resolve and things like string comparison. This can be made case sensitive using a `TemplateOptions` instance passed to the constructor of the parser, however, no more granular control (e.g. case insensitive resolution but case sensitive string matching) is currently possible.
+
+It is also possible to use a non-invariant culture, i.e. the current Thread's culture using another option.
+
+E.g. in the `NL-nl` locale and cultures enabled
+
+`$$ 1.2 $$`
+
+outputs
+
+`1,2`
+
 ## Notes ##
 * Support for C# operators *may* be supported, but not currently tested.
 * Casting is not supported right now. It can be worked around if required adding e.g. a method `Int32(...)` to the context.
