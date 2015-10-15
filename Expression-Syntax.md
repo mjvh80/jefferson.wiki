@@ -32,6 +32,10 @@ For example `foobar =~ /BAR/i` evaluates to true.
 
 Jefferson supports single quoted strings as an alternative to double quotes. As such the char literal is not supported.
 
+**symbols**
+
+Some symbols such as ∞, π, ≤ and ≥ are also supported.
+
 ## Type Coercion ##
 Type coercion is more flexible than C#. In particular the following implicit conversions are performed:
 
