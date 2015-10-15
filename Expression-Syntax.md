@@ -1,4 +1,12 @@
-Expressions follow mostly C# expressions. Some differences are documented here.
+Jefferson looks for `$$ expr $$` in text files. Expressions follow mostly C# expressions. Some differences are documented here.
+
+Names are resolved against a current context object, "this", or can be looked up in e.g. a key-value store if a *variable binder* is used. By default if a name cannot be resolved an exception is thrown. This behaviour can be controlled using the syntax
+
+```
+$$? UNKNOWN + 1 $$
+```
+
+Here no exception is thrown and the variable resolves to null which (in this case) is converted to 0.
 
 Expression can be commented out using `// ..` syntax, `/* ... */` is **not** supported right now. This means you can also comment out a directive by using `$$//#define .... /$$`.
 
@@ -18,6 +26,11 @@ For example `foobar =~ /BAR/i` evaluates to true.
 **and or**
 
 `&&` and `||` have aliases `and` and `or`, in particular because they're nicer to use from within an XML document.
+
+
+**single quotes**
+
+Jefferson supports single quoted strings as an alternative to double quotes. As such the char literal is not supported.
 
 ## Type Coercion ##
 Type coercion is more flexible than C#. In particular the following implicit conversions are performed:
