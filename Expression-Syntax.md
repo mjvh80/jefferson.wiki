@@ -10,31 +10,28 @@ Here no exception is thrown and the variable resolves to null which (in this cas
 
 Expressions can be commented out using `// ..` syntax, `/* ... */` is **not** supported right now. This means you can also comment out a directive by using `$$//#define .... /$$`.
 
-**Regex Literals**
-
+#### Regex Literals ####
 Jefferson supports regex literals of the form `/regex/flags`. The regular expression syntax used is standard .NET. Flags supported include:
 
 * i: match case insensitive (note: this may be the default depending on settings)
 * g: global match
 * todo
 
-**=~ operator**
+#### =~ and !~ operators ####
+For example `foobar =~ /BAR/i` evaluates to true. `!~` negates.
 
-For example `foobar =~ /BAR/i` evaluates to true.
-
-
-**and or**
-
+#### and / or ####
 `&&` and `||` have aliases `and` and `or`, in particular because they're nicer to use from within an XML document.
 
-
-**single quotes**
-
+#### single quotes ####
 Jefferson supports single quoted strings as an alternative to double quotes. As such the char literal is not supported.
 
-**symbols**
+#### if else ####
+Jefferson supports if *expressions*. Syntax is `if (predicate) ... else (...)`.
 
-Some symbols such as ∞, π, ≤ and ≥ are also supported. Use e.g. [SymWin](https://github.com/mjvh80/SymWin) to enter these easily.
+#### symbols ####
+
+Some symbols such as ∞, π, ≤ and ≥ are also supported. Use e.g. [SymWin](https://github.com/mjvh80/SymWin) to enter these easily. ∞ can be useful if e.g. supported for ordering components, it currently maps to `Double.PositiveInfinity`.
 
 ## Type Coercion ##
 Type coercion is more flexible than C#. In particular the following implicit conversions are performed:
@@ -45,6 +42,12 @@ Type coercion is more flexible than C#. In particular the following implicit con
 * 'null' literal is converted to null of the right type where appropriate
 * null is converted to 0 for value types
 * todo: complete
+
+## Restrictions ##
+* Casting is not supported
+* Indexers are currently limited to one argument
+* No support for using statements (i.e. names must be fully qualified)
+* There is no method overload resolution, although parameters are converted
 
 ## Notes ##
 * Support for C# operators *may* be supported, but not currently tested.
