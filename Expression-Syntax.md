@@ -48,6 +48,9 @@ Type coercion is more flexible than C#. In particular the following implicit con
 * Indexers are currently limited to one argument
 * No support for using statements (i.e. names must be fully qualified)
 * There is no method overload resolution, although parameters are converted
+* `??` is not currently supported
+
+It is fairly easy to support most of the above (save perhaps overload resolving but XSLT extensions don't do this either). Feel free to open a PR with any of these implemented otherwise they may appear on a as-needed basis. I would prefer to keep things simple so I'm not sure if casting or overload resolution should ever be supported.
 
 ## Notes ##
 * Support for C# operators *may* be supported, but not currently tested.
