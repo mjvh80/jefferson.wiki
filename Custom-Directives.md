@@ -1,0 +1,1 @@
+It is easy to add new directives to Jefferson. To do so you need to implement the interface `Jefferson.Directives.IDirective`. The beef of this interface is the method `Compile` which returns a LINQ expression. See existing directives for examples.
