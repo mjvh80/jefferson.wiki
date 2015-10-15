@@ -8,7 +8,7 @@ $$? UNKNOWN + 1 $$
 
 Here no exception is thrown and the variable resolves to null which (in this case) is converted to 0.
 
-Expression can be commented out using `// ..` syntax, `/* ... */` is **not** supported right now. This means you can also comment out a directive by using `$$//#define .... /$$`.
+Expressions can be commented out using `// ..` syntax, `/* ... */` is **not** supported right now. This means you can also comment out a directive by using `$$//#define .... /$$`.
 
 **Regex Literals**
 
