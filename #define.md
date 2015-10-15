@@ -18,10 +18,14 @@ $$#define fnA(arg0)$$
 $$/define$$
 
 $$#define int fnA(string arg0, Foo.Bar.SomeType arg1) = ... /$$
+
+$$#define foo =? unknown /$$
 ```
 
 * May be **empty**: **yes**
 * May be **nested**: **yes**
+
+As noted by the last syntax example, `=?` is supported instead of `=` to allow for unknown variables in the definition. These resolve to null by default.
 
 ## Examples ##
 
@@ -53,3 +57,5 @@ Note: when no type is specified, `string` is assumed. When the `#define` directi
 
 ## Notes ##
 This differs from the `#let` directive in that `#let` only binds a name within the statement, without affecting the context in any way. `#define` causes global changes visible across files. Note that the `Jefferson.FileProcessing` adds support for file-level scopes. This can be used to read in a tree of files in which for every file the variables of its ancestors are accessible but it cannot alter these.
+
+Currently no type can be specified in a #define except when functions are used.
