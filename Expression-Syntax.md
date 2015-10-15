@@ -34,7 +34,7 @@ Jefferson supports single quoted strings as an alternative to double quotes. As 
 
 **symbols**
 
-Some symbols such as ∞, π, ≤ and ≥ are also supported.
+Some symbols such as ∞, π, ≤ and ≥ are also supported. Use e.g. [SymWin](https://github.com/mjvh80/SymWin) to enter these easily.
 
 ## Type Coercion ##
 Type coercion is more flexible than C#. In particular the following implicit conversions are performed:
