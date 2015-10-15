@@ -27,7 +27,7 @@ For example `foobar =~ /BAR/i` evaluates to true. `!~` negates.
 Jefferson supports single quoted strings as an alternative to double quotes. As such the char literal is not supported.
 
 #### if else ####
-Jefferson supports if *expressions*. Syntax is `if (predicate) ... else (...)`.
+Jefferson supports if *expressions*. Syntax is `if (predicate) ... else ...`.
 
 #### symbols ####
 
