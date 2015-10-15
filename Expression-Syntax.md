@@ -43,4 +43,5 @@ Type coercion is more flexible than C#. In particular the following implicit con
 * todo: complete
 
 ## Notes ##
-Support for C# operators *may* be supported, but not currently tested.
+* Support for C# operators *may* be supported, but not currently tested.
+* Casting is not supported right now. It can be worked around if required adding e.g. a method `Int32(...)` to the context.
