@@ -27,8 +27,9 @@ For example `foobar =~ /BAR/i` evaluates to true. `!~` negates.
 #### and / or ####
 `&&` and `||` have aliases `and` and `or`, in particular because they're nicer to use from within an XML document.
 
-#### single quotes ####
+#### strings ####
 Jefferson supports single quoted strings as an alternative to double quotes. As such the char literal is not supported.
+Jefferson uses backtick `` ` `` as escape character, not `\`.
 
 #### if else ####
 Jefferson supports if *expressions*. Syntax is `if (predicate) ... else ...`.
