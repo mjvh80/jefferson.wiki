@@ -14,6 +14,8 @@
 * [[#each]]
 * [[#literal]]
 * [[#comment]]
+* [[#using]]
+* [[#error]]
 
 **File Processing**
 * [[Simple File Processing]]
