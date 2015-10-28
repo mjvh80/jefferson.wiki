@@ -17,7 +17,7 @@ For more info see [[Pragmas]].
 
 ## Example ##
 
-The file processor (provided in the `Jefferson.FileProcessing`) supports the `dontprocess` pragma which directs the processor not to perform any processing on a given file, e.g.
+The file processor (provided in the `Jefferson.FileProcessing`) supports the `dontprocess` and `once` pragmas which directs the processor not to perform any processing on a given file, e.g.
 
 ```xml
 <!-- $$#pragma dontprocess /$$ -->
