@@ -4,6 +4,8 @@ If names cannot be resolved the various namespaces currently added are inspected
 
 NOTE: the intention is that resolution is similar to how it happens in C#, however, there could be differences. If these are found please open an issue.
 
+---
+
 ## Syntax ##
 
 ```
