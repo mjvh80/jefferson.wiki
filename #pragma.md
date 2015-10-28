@@ -25,3 +25,11 @@ The file processor (provided in the `Jefferson.FileProcessing`) supports the `do
    <foo name="$$bar$$" />
 </root>
 ```
+
+```xml
+<!-- $$#pragma once /$$ -->
+<root>
+   $$#literal$$
+      Output $$ here. $$ foo $$ is not evaluated.
+   $$/literal$$
+</root>
