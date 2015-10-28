@@ -1,1 +1,1 @@
-`$$                   Copyright © Marcus van Houdt 2015                  $$`
+`$$#comment                   Copyright © Marcus van Houdt 2015                  /$$`
